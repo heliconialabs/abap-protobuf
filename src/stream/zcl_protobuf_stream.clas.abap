@@ -87,7 +87,7 @@ CLASS zcl_protobuf_stream DEFINITION
         VALUE(ro_ref) TYPE REF TO zcl_protobuf_stream .
     METHODS encode_uint64
       IMPORTING
-        !iv_val    TYPE int8
+        !iv_val    TYPE ty_uint64
       RETURNING
         VALUE(ro_ref) TYPE REF TO zcl_protobuf_stream .
     METHODS encode_uint32
